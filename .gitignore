@@ -1,0 +1,20 @@
+# PlatformIO
+.pio/
+.cpcache/
+.vscode/.browse.VC.db*
+.vscode/c_cpp_properties.json
+
+# Build outputs
+**/.pio/**
+**/build/**
+
+# Secrets
+include/secrets.h
+.env*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
